@@ -2571,3 +2571,10 @@ grid-template-columns:1fr;
   box-shadow: none !important;
   border: none !important;
 }
+/* Safari mobile SVG rendering fix */
+
+@media (max-width: 1100px) {
+  .journey-map-new svg [filter] {
+    filter: none !important;
+  }
+}
