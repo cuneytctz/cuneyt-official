@@ -2282,3 +2282,167 @@ grid-template-columns:1fr;
     font-size: 11px;
   }
 }
+
+/* MOBILE HERO OPTIMIZATION */
+
+@media (max-width: 768px) {
+
+  .hero {
+    display: flex !important;
+    flex-direction: column !important;
+    padding: 105px 20px 35px !important;
+    gap: 24px !important;
+    min-height: auto !important;
+  }
+
+  .hero-photo {
+    order: -1;
+    width: 100% !important;
+    max-width: 300px !important;
+    margin: 0 auto !important;
+  }
+
+  .hero .photo-frame {
+    width: 100% !important;
+    height: 340px !important;
+    min-height: 0 !important;
+  }
+
+  .hero-copy {
+    width: 100% !important;
+    text-align: center;
+  }
+
+  .hero h1.hero-subtitle {
+    font-size: 28px !important;
+    line-height: 1.2 !important;
+    margin: 15px 0 !important;
+  }
+
+  .hero-description {
+    font-size: 15px !important;
+    line-height: 1.6 !important;
+  }
+
+  .hero-actions {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px !important;
+    margin: 22px 0 !important;
+  }
+
+  .hero-actions a {
+    font-size: 13px !important;
+    padding: 13px 8px !important;
+    width: 100% !important;
+  }
+
+  .hero-details {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px !important;
+    margin-top: 20px !important;
+  }
+
+  .hero-details > div {
+    padding: 10px 4px !important;
+    border: none !important;
+    text-align: center;
+  }
+
+  .hero-details strong {
+    font-size: 24px !important;
+  }
+
+  .hero-details span {
+    font-size: 11px !important;
+  }
+
+  .journey-map-new {
+    width: 100% !important;
+    max-width: 340px !important;
+    margin: 15px auto !important;
+  }
+}
+
+/* MOBILE HERO OPTIMIZATION */
+
+@media (max-width: 768px) {
+
+  .hero {
+    display: flex !important;
+    flex-direction: column !important;
+    padding: 105px 20px 35px !important;
+    gap: 24px !important;
+    min-height: auto !important;
+  }
+
+  .hero-photo {
+    order: -1;
+    width: 100% !important;
+    max-width: 300px !important;
+    margin: 0 auto !important;
+  }
+
+  .hero .photo-frame {
+    width: 100% !important;
+    height: 340px !important;
+    min-height: 0 !important;
+  }
+
+  .hero-copy {
+    width: 100% !important;
+    text-align: center;
+  }
+
+  .hero h1.hero-subtitle {
+    font-size: 28px !important;
+    line-height: 1.2 !important;
+    margin: 15px 0 !important;
+  }
+
+  .hero-description {
+    font-size: 15px !important;
+    line-height: 1.6 !important;
+  }
+
+  .hero-actions {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px !important;
+    margin: 22px 0 !important;
+  }
+
+  .hero-actions a {
+    font-size: 13px !important;
+    padding: 13px 8px !important;
+    width: 100% !important;
+  }
+
+  .hero-details {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px !important;
+    margin-top: 20px !important;
+  }
+
+  .hero-details > div {
+    padding: 10px 4px !important;
+    border: none !important;
+    text-align: center;
+  }
+
+  .hero-details strong {
+    font-size: 24px !important;
+  }
+
+  .hero-details span {
+    font-size: 11px !important;
+  }
+
+  .journey-map-new {
+    width: 100% !important;
+    max-width: 340px !important;
+    margin: 15px auto !important;
+  }
+}
