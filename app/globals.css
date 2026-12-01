@@ -2563,3 +2563,11 @@ grid-template-columns:1fr;
     white-space: nowrap;
   }
 }
+/* Journey map transparent background */
+
+.journey-map-new,
+.journey-map-new svg {
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+}
