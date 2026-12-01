@@ -1,5 +1,5 @@
 "use client";
-
+import JourneyMap from "./JourneyMap";
 import Image from "next/image";
 import { useLanguage } from "../context/LanguageContext";
 
@@ -27,7 +27,7 @@ export default function Hero() {
             {t.hero.secondaryButton}
           </a>
         </div>
-
+  <JourneyMap />
         <div className="hero-details">
           <div>
             <strong>1978</strong>
