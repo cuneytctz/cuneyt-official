@@ -2149,3 +2149,45 @@ grid-template-columns:1fr;
     padding: 32px 26px;
   }
 }
+/* HERO DESIGN UPDATE */
+
+.hero h1.hero-subtitle {
+  font-size: clamp(30px, 3.2vw, 46px);
+  line-height: 1.18;
+  letter-spacing: -1.2px;
+  font-weight: 700;
+  margin-bottom: 22px;
+}
+
+.hero .journey-map-new {
+  width: 100%;
+  max-width: 480px;
+  margin: 12px auto;
+}
+
+.hero .journey-map-new svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.hero .hero-details {
+  margin-top: 20px;
+}
+
+@media (min-width: 901px) {
+  .hero .hero-photo {
+    align-self: center;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero h1.hero-subtitle {
+    font-size: 32px;
+    letter-spacing: -0.6px;
+  }
+
+  .hero .journey-map-new {
+    max-width: 360px;
+  }
+}
