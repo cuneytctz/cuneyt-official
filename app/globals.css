@@ -2217,3 +2217,68 @@ grid-template-columns:1fr;
     max-height: 260px;
   }
 }
+/* MOBIL HERO DUZENLEMESI */
+
+@media (max-width: 900px) {
+  .hero {
+    display: flex;
+    flex-direction: column;
+    padding: 110px 24px 40px;
+    gap: 28px;
+    min-height: auto;
+  }
+
+  .hero-photo {
+    order: -1;
+    width: 100%;
+    max-width: 340px;
+    margin: 0 auto;
+  }
+
+  .photo-frame {
+    width: 100%;
+    height: 380px;
+    min-height: 0;
+  }
+
+  .hero-copy {
+    width: 100%;
+    text-align: center;
+  }
+
+  .hero-subtitle {
+    font-size: clamp(26px, 6vw, 36px);
+    line-height: 1.2;
+  }
+
+  .hero-description {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .hero-actions {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .journey-map-new {
+    width: 100%;
+    max-width: 600px;
+    margin: 16px auto;
+  }
+
+  .hero-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    text-align: center;
+  }
+
+  .hero-details strong {
+    font-size: 24px;
+  }
+
+  .hero-details span {
+    font-size: 11px;
+  }
+}
