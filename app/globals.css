@@ -2191,3 +2191,29 @@ grid-template-columns:1fr;
     max-width: 360px;
   }
 }
+/* Premium Journey Globe */
+
+.hero .journey-map-new {
+  width: 100%;
+  max-width: 580px;
+  margin: 10px 0 20px;
+}
+
+.hero .journey-map-new svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 340px;
+  overflow: visible;
+}
+
+@media (max-width: 900px) {
+  .hero .journey-map-new {
+    max-width: 420px;
+    margin: 15px auto;
+  }
+
+  .hero .journey-map-new svg {
+    max-height: 260px;
+  }
+}
