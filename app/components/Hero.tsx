@@ -14,7 +14,7 @@ export default function Hero() {
       <div className="hero-copy">
         <p className="hero-label">{t.hero.label}</p>
 
-        <p className="hero-subtitle">{t.hero.subtitle}</p>
+        <h1 className="hero-subtitle">{t.hero.subtitle}</h1>
 
         <p className="hero-description">{t.hero.description}</p>
 
@@ -47,20 +47,7 @@ export default function Hero() {
       </div>
 
       <div className="hero-photo">
-        <div className="route-visual" aria-hidden="true">
-          <span className="route-city route-istanbul">
-            {t.hero.istanbul}
-          </span>
-
-          <div className="route-line">
-            <span className="route-pulse" />
-          </div>
-
-          <span className="route-city route-almaty">
-            {t.hero.almaty}
-          </span>
-        </div>
-
+        
         <div className="photo-frame">
           <Image
             src="/images/profile.jpg"
@@ -74,7 +61,7 @@ export default function Hero() {
           <div className="photo-overlay" />
 
           <div className="photo-caption">
-            <span>{t.hero.badge}</span>
+            
             <strong>Cüneyt Tanrıverdi</strong>
           </div>
         </div>
