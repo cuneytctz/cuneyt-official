@@ -92,9 +92,7 @@ export default function Hero() {
             }}
           />
 
-          <div className="photo-caption">
-            <strong>Cüneyt Tanrıverdi</strong>
-          </div>
+         
         </div>
       </div>
     </section>
