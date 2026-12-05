@@ -2705,3 +2705,43 @@ grid-template-columns:1fr;
     width: 100%;
   }
 }
+/* Yeni profil fotografi yerlesimi */
+
+@media (min-width: 901px) {
+  .hero .hero-photo {
+    transform: translateY(-100px);
+  }
+}
+
+@media (max-width: 900px) {
+  .hero .hero-photo {
+    width: 100% !important;
+    max-width: 600px !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 auto 24px !important;
+    transform: none !important;
+  }
+
+  .hero .photo-frame {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    aspect-ratio: 16 / 9 !important;
+  }
+
+  .hero .profile-image {
+    object-fit: contain !important;
+    object-position: center !important;
+  }
+
+  .hero .photo-caption {
+    bottom: 15px !important;
+    left: 20px !important;
+  }
+
+  .hero .photo-caption strong {
+    font-size: 20px !important;
+  }
+}
