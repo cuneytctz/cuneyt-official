@@ -219,24 +219,8 @@ export default function Media() {
                     {item.description[language]}
                   </p>
 
-                  <a
-                    href={item.image}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    style={{
-                      display: "inline-block",
-                      color: "#ef3038",
-                      fontWeight: 600,
-                      marginTop: "20px",
-                    }}
-                  >
-                    {{
-                      tr: "Orijinal Haberi Gör ↗",
-                      ru: "Оригинал публикации ↗",
-                      kz: "Түпнұсқаны көру ↗",
-                      en: "View Original Article ↗",
-                    }[language]}
-                  </a>
+              
+                   
                 </div>
               </article>
             ))}
