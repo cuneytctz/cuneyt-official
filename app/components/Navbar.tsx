@@ -17,7 +17,7 @@ export default function Navbar() {
     setIsMenuOpen(false);
   };
 
-  const links = [
+    const links = [
     { href: "/#about", label: t.nav.about },
     { href: "/#journey", label: t.nav.journey },
     { href: "/#values", label: t.nav.values },
@@ -25,6 +25,15 @@ export default function Navbar() {
     { href: "/#gallery", label: t.nav.gallery },
     { href: "/#articles", label: t.nav.articles },
     { href: "/blog", label: t.nav.blog },
+    {
+      href: "/#music",
+      label: {
+        tr: "Müzik",
+        ru: "Музыка",
+        kz: "Музыка",
+        en: "Music",
+      }[language],
+    },
     { href: "/#contact", label: t.nav.contact },
   ];
 
