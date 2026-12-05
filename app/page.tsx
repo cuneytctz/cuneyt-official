@@ -37,7 +37,7 @@ export default function Home() {
 
       <section className="nature-section" id="life">
         <Image
-          src="/images/nature.jpg"
+         src="/images/nature-new.jpg"
           alt="Cüneyt Tanrıverdi"
           fill
           sizes="100vw"
