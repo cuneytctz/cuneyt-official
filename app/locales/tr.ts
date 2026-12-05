@@ -6,7 +6,7 @@ const tr = {
     { year: "1978", title: "İstanbul’da doğdum", text: "13 Kasım 1978 tarihinde İstanbul’da dünyaya geldim. Hayatımın ilk yılları Kadıköy ve çevresinde geçti." },
     { year: "1980’ler", title: "Çocukluk ve eğitim yılları", text: "Çocukluk yıllarım Yeldeğirmeni ve Kozyatağı’nda geçti. Eğitim hayatım boyunca sorumluluk almayı öğrendim." },
     { year: "1990’lar", title: "İlk iş deneyimleri", text: "Muhasebe, gümrük, satış ve operasyon alanlarında edindiğim tecrübeler sonraki işlerimin temelini oluşturdu." },
-    { year: "1990’lar", title: "Galatasaray sevdasıyla geçen gençlik", text: "Futbol bana aidiyet, mücadele, sabır ve takım ruhunu öğretti." },
+    { year: "1990’lar", title: "Armanın Uğruna Harcanan Hayatlar", text: "Okulu, işi, sevgiliyi bir tarafa; Galatasaray’ı diğer tarafa koyduğumuz yıllar… Okulu kırıp maçlara gittiğimiz, deplasman uğruna sevgilimizden ayrıldığımız bir gençlik. Bizim için Galatasaray sadece bir futbol takımı değil, bir yaşam biçimiydi.",},
     { year: "2003", title: "Kazakistan yolları", text: "İş nedeniyle Almatı’ya geldim. Kısa süreli görünen bu yolculuk hayatımın önemli dönüm noktalarından biri oldu." },
     { year: "2003–2005", title: "Casino dönemi", text: "Yönetim ve operasyon alanında çalışarak uluslararası iş tecrübesi kazandım." },
     { year: "2005–2007", title: "Otel dönemi", text: "Hizmet, organizasyon, müşteri ilişkileri ve ekip yönetimi alanlarında deneyim edindim." },
