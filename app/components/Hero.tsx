@@ -1,4 +1,5 @@
 "use client";
+
 import JourneyMap from "./JourneyMap";
 import Image from "next/image";
 import { useLanguage } from "../context/LanguageContext";
@@ -27,7 +28,9 @@ export default function Hero() {
             {t.hero.secondaryButton}
           </a>
         </div>
-  <JourneyMap />
+
+        <JourneyMap />
+
         <div className="hero-details">
           <div>
             <strong>1978</strong>
@@ -46,22 +49,50 @@ export default function Hero() {
         </div>
       </div>
 
-      <div className="hero-photo">
-        
-        <div className="photo-frame">
+      <div
+        className="hero-photo"
+        style={{
+          width: "100%",
+          maxWidth: "720px",
+          alignSelf: "center",
+          justifySelf: "center",
+        }}
+      >
+        <div
+          className="photo-frame"
+          style={{
+            position: "relative",
+            width: "100%",
+            height: "auto",
+            minHeight: "0",
+            maxHeight: "none",
+            aspectRatio: "16 / 9",
+            overflow: "hidden",
+            borderRadius: "24px",
+          }}
+        >
           <Image
-            src="/images/profile.jpg"
+            src="/images/profile-new.jpeg"
             alt="Cüneyt Tanrıverdi"
             fill
             priority
-            sizes="(max-width: 900px) 90vw, 42vw"
+            sizes="(max-width: 900px) 90vw, 45vw"
             className="profile-image"
+            style={{
+              objectFit: "contain",
+              objectPosition: "center",
+            }}
           />
 
-          <div className="photo-overlay" />
+          <div
+            className="photo-overlay"
+            style={{
+              background:
+                "linear-gradient(to top, rgba(0,0,0,0.65), transparent 35%)",
+            }}
+          />
 
           <div className="photo-caption">
-            
             <strong>Cüneyt Tanrıverdi</strong>
           </div>
         </div>
