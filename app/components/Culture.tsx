@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState, useEffect } from "react";
@@ -90,92 +91,36 @@ export default function Culture() {
   }, [selected]);
 
   return (
-    <section
-      id="culture"
-      style={{
-        background: "#f3f5f8",
-        color: "#101827",
-        padding: "90px 24px",
-        scrollMarginTop: "100px",
-      }}
-    >
-      <div
-        style={{
-          maxWidth: "1200px",
-          margin: "0 auto",
-          textAlign: "center",
-        }}
-      >
+    <section id="culture" className="culture-section">
+      <div className="culture-container">
         <p className="section-label">{text.label}</p>
 
-        <h2
-          style={{
-            fontSize: "clamp(30px, 4vw, 48px)",
-            margin: "20px 0",
-            fontWeight: 600,
-          }}
-        >
-          {text.title}
-        </h2>
+        <h2 className="culture-title">{text.title}</h2>
 
-        <p
-          style={{
-            maxWidth: "850px",
-            margin: "0 auto 40px",
-            fontSize: "17px",
-            lineHeight: 1.9,
-            color: "#64748b",
-          }}
-        >
+        <p className="culture-description">
           {text.description}
         </p>
 
-        <div
-          style={{
-            display: "flex",
-            flexWrap: "wrap",
-            justifyContent: "center",
-            gap: "24px",
-          }}
-        >
+        <div className="culture-grid">
           {photos.map((photo, index) => (
             <button
               type="button"
               key={photo}
               onClick={() => setSelected(index)}
-              style={{
-                position: "relative",
-                flex: "0 1 280px",
-                width: "100%",
-                maxWidth: "100%",
-                aspectRatio: "4 / 3",
-                overflow: "hidden",
-                borderRadius: "18px",
-                boxShadow: "0 12px 30px rgba(0,0,0,0.10)",
-                border: "none",
-                padding: 0,
-                cursor: "zoom-in",
-                background: "#e2e8f0",
-              }}
+              className="culture-photo"
             >
               <Image
                 src={photo}
                 alt={`${text.title} - ${index + 1}`}
                 fill
-                sizes="(max-width: 768px) 90vw, 280px"
+                sizes="(max-width: 768px) 45vw, 280px"
                 style={{ objectFit: "cover" }}
               />
             </button>
           ))}
         </div>
 
-        <p
-          style={{
-            marginTop: "25px",
-            fontSize: "14px",
-            color: "#64748b",
-          }}
-        >
+        <p className="culture-subtitle">
           {text.subtitle}
         </p>
       </div>
@@ -186,33 +131,14 @@ export default function Culture() {
           aria-modal="true"
           aria-label={text.title}
           onClick={() => setSelected(null)}
-          style={{
-            position: "fixed",
-            inset: 0,
-            zIndex: 99999,
-            background: "rgba(0,0,0,0.95)",
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "center",
-            padding: "60px 50px",
-          }}
+          className="culture-lightbox"
         >
           <button
             type="button"
             autoFocus
             aria-label={text.close}
             onClick={() => setSelected(null)}
-            style={{
-              position: "absolute",
-              top: "20px",
-              right: "25px",
-              background: "transparent",
-              border: "none",
-              color: "white",
-              fontSize: "32px",
-              cursor: "pointer",
-              zIndex: 2,
-            }}
+            className="culture-close"
           >
             ✕
           </button>
@@ -226,40 +152,21 @@ export default function Culture() {
                 (selected - 1 + photos.length) % photos.length
               );
             }}
-            style={{
-              position: "absolute",
-              left: "12px",
-              background: "rgba(255,255,255,0.12)",
-              color: "white",
-              border: "none",
-              borderRadius: "50%",
-              width: "42px",
-              height: "42px",
-              fontSize: "26px",
-              cursor: "pointer",
-              zIndex: 2,
-            }}
+            className="culture-arrow culture-prev"
           >
             ‹
           </button>
 
           <div
             onClick={(e) => e.stopPropagation()}
-            style={{
-              position: "relative",
-              width: "100%",
-              height: "80vh",
-              maxWidth: "1200px",
-            }}
+            className="culture-large-photo"
           >
             <Image
               src={photos[selected]}
               alt={`${text.title} - ${selected + 1}`}
               fill
-              sizes="90vw"
-              style={{
-                objectFit: "contain",
-              }}
+              sizes="95vw"
+              style={{ objectFit: "contain" }}
             />
           </div>
 
@@ -270,35 +177,185 @@ export default function Culture() {
               e.stopPropagation();
               setSelected((selected + 1) % photos.length);
             }}
-            style={{
-              position: "absolute",
-              right: "12px",
-              background: "rgba(255,255,255,0.12)",
-              color: "white",
-              border: "none",
-              borderRadius: "50%",
-              width: "42px",
-              height: "42px",
-              fontSize: "26px",
-              cursor: "pointer",
-              zIndex: 2,
-            }}
+            className="culture-arrow culture-next"
           >
             ›
           </button>
 
-          <p
-            style={{
-              position: "absolute",
-              bottom: "20px",
-              color: "white",
-              fontSize: "14px",
-            }}
-          >
+          <p className="culture-counter">
             {selected + 1} / {photos.length}
           </p>
         </div>
       )}
+
+      <style jsx>{`
+        .culture-section {
+          background: #f3f5f8;
+          color: #101827;
+          padding: 90px 24px;
+          scroll-margin-top: 100px;
+        }
+
+        .culture-container {
+          max-width: 1200px;
+          margin: 0 auto;
+          text-align: center;
+        }
+
+        .culture-title {
+          font-size: clamp(30px, 4vw, 48px);
+          margin: 20px 0;
+          font-weight: 600;
+        }
+
+        .culture-description {
+          max-width: 850px;
+          margin: 0 auto 40px;
+          font-size: 17px;
+          line-height: 1.9;
+          color: #64748b;
+        }
+
+        .culture-grid {
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 24px;
+        }
+
+        .culture-photo {
+          position: relative;
+          flex: 0 0 calc((100% - 72px) / 4);
+          max-width: 280px;
+          min-width: 0;
+          aspect-ratio: 4 / 3;
+          overflow: hidden;
+          border-radius: 18px;
+          box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+          border: none;
+          padding: 0;
+          cursor: zoom-in;
+          background: #e2e8f0;
+        }
+
+        .culture-subtitle {
+          margin-top: 25px;
+          font-size: 14px;
+          color: #64748b;
+        }
+
+        .culture-lightbox {
+          position: fixed;
+          inset: 0;
+          z-index: 99999;
+          background: rgba(0, 0, 0, 0.95);
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          padding: 60px 50px;
+        }
+
+        .culture-large-photo {
+          position: relative;
+          width: 100%;
+          height: 80vh;
+          max-width: 1200px;
+        }
+
+        .culture-close {
+          position: absolute;
+          top: 20px;
+          right: 25px;
+          background: transparent;
+          border: none;
+          color: white;
+          font-size: 32px;
+          cursor: pointer;
+          z-index: 2;
+        }
+
+        .culture-arrow {
+          position: absolute;
+          background: rgba(255, 255, 255, 0.15);
+          color: white;
+          border: none;
+          border-radius: 50%;
+          width: 42px;
+          height: 42px;
+          font-size: 26px;
+          cursor: pointer;
+          z-index: 2;
+        }
+
+        .culture-prev {
+          left: 12px;
+        }
+
+        .culture-next {
+          right: 12px;
+        }
+
+        .culture-counter {
+          position: absolute;
+          bottom: 20px;
+          color: white;
+          font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+          .culture-section {
+            padding: 55px 18px;
+          }
+
+          .culture-title {
+            font-size: 28px;
+            line-height: 1.3;
+            margin: 16px 0 20px;
+          }
+
+          .culture-description {
+            font-size: 15px;
+            line-height: 1.75;
+            margin-bottom: 28px;
+          }
+
+          .culture-grid {
+            gap: 12px;
+          }
+
+          .culture-photo {
+            flex: 0 0 calc((100% - 12px) / 2);
+            max-width: none;
+            border-radius: 12px;
+          }
+
+          .culture-subtitle {
+            font-size: 12px;
+            margin-top: 20px;
+          }
+
+          .culture-lightbox {
+            padding: 50px 12px;
+          }
+
+          .culture-large-photo {
+            height: 75vh;
+          }
+
+          .culture-arrow {
+            width: 36px;
+            height: 36px;
+          }
+
+          .culture-prev {
+            left: 5px;
+          }
+
+          .culture-next {
+            right: 5px;
+          }
+        }
+      `}</style>
     </section>
   );
 }
