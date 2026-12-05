@@ -171,7 +171,7 @@ export default function Gallery() {
                 alt={`${text.count} ${index + 1}`}
                 fill
                 sizes="(max-width: 780px) 50vw, 25vw"
-                style={{ objectFit: "cover" }}
+               style={{ objectFit: "contain", objectPosition: "center" }}
               />
             </button>
           ))}
