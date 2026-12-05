@@ -79,17 +79,17 @@ export default function Media() {
             boxShadow: "0 15px 40px rgba(0,0,0,0.15)",
           }}
         >
-          <iframe
-            src="https://www.youtube-nocookie.com/embed/fhUyBDpigGM?start=222&end=252&rel=0"
-            title={text.subtitle}
-            loading="lazy"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowFullScreen
+          <video
+            src="/kazakh-tv-2015.mp4"
+            controls
+            playsInline
+            preload="metadata"
             style={{
               display: "block",
               width: "100%",
               aspectRatio: "16 / 9",
-              border: "0",
+              objectFit: "contain",
+              background: "#000000",
             }}
           />
         </div>
@@ -101,7 +101,7 @@ export default function Media() {
             marginTop: "18px",
           }}
         >
-          KAZAKH TV · 03:42 – 04:12
+          KAZAKH TV · Modern Nomads #11 · 15.10.2015
         </p>
 
         <a
