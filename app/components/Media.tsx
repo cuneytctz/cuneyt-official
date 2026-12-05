@@ -119,7 +119,129 @@ export default function Media() {
           }}
         >
           ▶ {text.button}
-        </a>
+               </a>
+
+        <div style={{ marginTop: "80px" }}>
+          <h2 style={{ fontSize: "32px", marginBottom: "35px" }}>
+            {{
+              tr: "Yazılı Basın ve Arşiv",
+              ru: "Печатные СМИ и архив",
+              kz: "Баспасөз және мұрағат",
+              en: "Press and Archives",
+            }[language]}
+          </h2>
+
+          <div
+            style={{
+              display: "grid",
+              gridTemplateColumns:
+                "repeat(auto-fit, minmax(min(100%, 300px), 1fr))",
+              gap: "30px",
+            }}
+          >
+            {[
+              {
+                image: "/images/turkel-alatau.jpg",
+                source: "Türkel Gazetesi",
+                title: "Alatau Restaurant",
+                description: {
+                  tr: "Almatı'daki restoran işletmeciliği dönemime ait gazete tanıtımı.",
+                  ru: "Публикация о периоде моей работы в ресторанном бизнесе Алматы.",
+                  kz: "Алматыдағы мейрамхана бизнесіндегі қызметім туралы жарияланым.",
+                  en: "A newspaper feature from my years in the restaurant business in Almaty.",
+                },
+              },
+              {
+                image: "/images/ipekyolu-alatau.jpg",
+                source: "İpekyolu Dergisi",
+                title: {
+                  tr: "Kazakistan Alatau'da Fasıl Keyfi",
+                  ru: "Турецкая музыка в ресторане Alatau",
+                  kz: "Alatau мейрамханасындағы түрік музыкасы",
+                  en: "Turkish Music at Alatau Restaurant",
+                }[language],
+                description: {
+                  tr: "Türk mutfağını, müziğini ve kültürünü Kazakistan'da tanıtmak amacıyla gerçekleştirdiğimiz çalışmalar.",
+                  ru: "Наша деятельность по популяризации турецкой кухни, музыки и культуры в Казахстане.",
+                  kz: "Қазақстанда түрік тағамдарын, музыкасын және мәдениетін таныстыру бағытындағы жұмыстарымыз.",
+                  en: "Our efforts to promote Turkish cuisine, music and culture in Kazakhstan.",
+                },
+              },
+            ].map((item) => (
+              <article
+                key={item.image}
+                style={{
+                  background: "#ffffff",
+                  borderRadius: "20px",
+                  overflow: "hidden",
+                  boxShadow: "0 10px 30px rgba(0,0,0,0.08)",
+                  textAlign: "left",
+                }}
+              >
+                <a
+                  href={item.image}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    src={item.image}
+                    alt={item.source}
+                    loading="lazy"
+                    style={{
+                      width: "100%",
+                      height: "280px",
+                      objectFit: "contain",
+                      background: "#e9edf2",
+                      cursor: "zoom-in",
+                    }}
+                  />
+                </a>
+
+                <div style={{ padding: "25px" }}>
+                  <p style={{ color: "#ef3038", fontWeight: 600 }}>
+                    {item.source}
+                  </p>
+
+                  <p style={{ color: "#64748b", fontSize: "13px" }}>
+                    {{
+                      tr: "Yaklaşık 2006–2007",
+                      ru: "Примерно 2006–2007",
+                      kz: "Шамамен 2006–2007",
+                      en: "Circa 2006–2007",
+                    }[language]}
+                  </p>
+
+                  <h3 style={{ fontSize: "22px", margin: "12px 0" }}>
+                    {item.title}
+                  </h3>
+
+                  <p style={{ color: "#64748b", lineHeight: 1.7 }}>
+                    {item.description[language]}
+                  </p>
+
+                  <a
+                    href={item.image}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{
+                      display: "inline-block",
+                      color: "#ef3038",
+                      fontWeight: 600,
+                      marginTop: "20px",
+                    }}
+                  >
+                    {{
+                      tr: "Orijinal Haberi Gör ↗",
+                      ru: "Оригинал публикации ↗",
+                      kz: "Түпнұсқаны көру ↗",
+                      en: "View Original Article ↗",
+                    }[language]}
+                  </a>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
       </div>
     </section>
   );
