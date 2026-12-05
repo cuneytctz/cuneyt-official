@@ -35,10 +35,15 @@ const content = {
   },
 };
 
-const photos = [
+
+ const photos = [
   "/images/culture/IMG_5413.jpeg",
   "/images/culture/IMG_5414.jpeg",
   "/images/culture/IMG_5455.jpeg",
+  "/images/gallery/20141127_114753_Original.jpeg",
+  "/images/gallery/Screenshot_2019-11-07-23-47-30-288_com.instagram.android.png",
+  "/images/gallery/FB_IMG_1574346894623.jpeg",
+  "/images/gallery/A6691D8B-0A46-47D9-8F91-2379F4DCAAAB.jpeg",
 ];
 
 export default function Culture() {
