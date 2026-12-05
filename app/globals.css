@@ -2961,3 +2961,65 @@ grid-template-columns:1fr;
   margin-top: auto;
   align-self: flex-start;
 }
+/* DESKTOP HERO BALANCE */
+
+@media (min-width: 901px) {
+
+  .hero {
+    min-height: 100svh;
+    padding: 125px 6% 45px;
+    grid-template-columns: 1.05fr 1fr;
+    align-items: center;
+    gap: 50px;
+  }
+
+  .hero h1.hero-subtitle {
+    font-size: clamp(30px, 3vw, 44px);
+    line-height: 1.18;
+    margin-top: 20px;
+    margin-bottom: 18px;
+  }
+
+  .hero-description {
+    margin-top: 18px;
+    font-size: 17px;
+    line-height: 1.7;
+  }
+
+  .hero-actions {
+    margin-top: 25px;
+  }
+
+  .hero .journey-map-new {
+    max-width: 380px;
+    margin: 12px 0 8px;
+  }
+
+  .hero .journey-map-new svg {
+    max-height: 220px;
+  }
+
+  .hero .hero-photo {
+    align-self: start;
+    margin-top: 65px;
+    transform: none;
+  }
+
+  .hero .photo-frame {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border-radius: 24px;
+  }
+
+  .hero .profile-image {
+    object-fit: contain;
+    object-position: center;
+  }
+
+  .hero .hero-details {
+    margin-top: 15px;
+    padding-top: 18px;
+  }
+
+}
