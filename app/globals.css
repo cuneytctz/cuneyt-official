@@ -2578,3 +2578,130 @@ grid-template-columns:1fr;
     filter: none !important;
   }
 }
+/* MUSIC SECTION */
+
+.music-section {
+  padding: 100px 24px;
+  background: linear-gradient(
+    135deg,
+    #080f1e 0%,
+    #14243e 65%,
+    #241323 100%
+  );
+  color: #ffffff;
+  scroll-margin-top: 100px;
+}
+
+.music-heading {
+  max-width: 800px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.music-heading .section-label {
+  color: #ff3038;
+  letter-spacing: 4px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.music-heading h2 {
+  font-size: clamp(30px, 4vw, 48px);
+  font-weight: 700;
+  color: #ffffff;
+  margin: 18px 0;
+  line-height: 1.2;
+}
+
+.music-heading h3 {
+  font-size: 22px;
+  color: #b8c8df;
+  font-weight: 400;
+  margin-bottom: 22px;
+}
+
+.music-description {
+  font-size: 17px;
+  line-height: 1.9;
+  color: #aeb9ca;
+}
+
+.music-channel {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 45px 25px;
+  text-align: center;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 26px;
+}
+
+.music-icon {
+  display: grid;
+  place-items: center;
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 24px;
+  border-radius: 50%;
+  background: rgba(255,48,56,0.12);
+  color: #ff3038;
+  font-size: 48px;
+  border: 1px solid rgba(255,48,56,0.35);
+  box-shadow: 0 0 35px rgba(255,48,56,0.12);
+}
+
+.music-channel h3 {
+  font-size: 26px;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.music-channel p {
+  color: #9caac0;
+  font-size: 15px;
+}
+
+.music-youtube-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 28px;
+  padding: 15px 30px;
+  background: #ef3038;
+  color: #ffffff;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform 0.25s, background 0.25s;
+}
+
+.music-youtube-button:hover {
+  background: #d91f2a;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+  .music-section {
+    padding: 65px 20px;
+  }
+
+  .music-heading h2 {
+    font-size: 32px;
+  }
+
+  .music-description {
+    font-size: 15px;
+  }
+
+  .music-channel {
+    padding: 30px 18px;
+  }
+
+  .music-channel h3 {
+    font-size: 22px;
+  }
+
+  .music-youtube-button {
+    width: 100%;
+  }
+}
