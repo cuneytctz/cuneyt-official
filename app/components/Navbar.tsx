@@ -40,7 +40,10 @@ export default function Navbar() {
 
   return (
   <header className="navbar">
-
+<Link href="/#home" className="brand"
+  onClick={() => setIsMenuOpen(false)}>
+  CÜNEYT <span>TANRIVERDİ</span>
+</Link>
      <nav className="navigation">
   {links
     .filter((link) => link.href !== "/#contact")
