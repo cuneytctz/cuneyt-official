@@ -12,6 +12,7 @@ import Articles from "./components/Articles";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import Navbar from "./components/Navbar";
+import Music from "./components/Music";
 import { useLanguage } from "./context/LanguageContext";
 
 export default function Home() {
@@ -52,8 +53,9 @@ export default function Home() {
       <Gallery />
       <Values />
       <Career />
-      <Articles />
-      <Contact />
+<Articles />
+<Music />
+<Contact />
       <Footer />
     </main>
   );
