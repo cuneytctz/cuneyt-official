@@ -2926,3 +2926,38 @@ grid-template-columns:1fr;
     margin-top: 35px;
   }
 }
+/* Şirketler ve Projeler - Kart hizalama */
+.projects-grid {
+  align-items: stretch;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.project-card .project-logo {
+  width: 180px;
+  height: 130px;
+  object-fit: contain;
+  object-position: left center;
+  margin-bottom: 30px;
+}
+
+.project-card h3 {
+  margin-top: 0;
+  margin-bottom: 24px;
+}
+
+.project-card p {
+  flex-grow: 1;
+  margin-bottom: 30px;
+}
+
+.project-card .primary-button {
+  margin-top: auto;
+  align-self: flex-start;
+}
