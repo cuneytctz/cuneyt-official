@@ -14,6 +14,7 @@ import Footer from "./components/Footer";
 import Navbar from "./components/Navbar";
 import Music from "./components/Music";
 import Media from "./components/Media";
+import Culture from "./components/Culture";
 import { useLanguage } from "./context/LanguageContext";
 
 export default function Home() {
@@ -53,7 +54,8 @@ export default function Home() {
 
       <Gallery />
       <Values />
-      <Career />
+     <Career />
+<Culture />
 <Articles />
 <Music />
 <Media />
