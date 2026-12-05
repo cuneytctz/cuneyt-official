@@ -80,7 +80,7 @@ export default function Media() {
           }}
         >
           <video
-            src="/kazakh-tv-2015.mp4"
+           src="/kazakh-tv-2015%20(1).mp4"
             controls
             playsInline
             preload="metadata"
