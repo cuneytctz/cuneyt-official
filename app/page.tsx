@@ -13,6 +13,7 @@ import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import Navbar from "./components/Navbar";
 import Music from "./components/Music";
+import Media from "./components/Media";
 import { useLanguage } from "./context/LanguageContext";
 
 export default function Home() {
@@ -55,6 +56,7 @@ export default function Home() {
       <Career />
 <Articles />
 <Music />
+<Media />
 <Contact />
       <Footer />
     </main>
