@@ -45,13 +45,15 @@ export default function Navbar() {
         CÜNEYT <span>TANRIVERDİ</span>
       </Link>
 
-      <nav className="navigation">
-        {links.map((link) => (
-          <Link key={link.href} href={link.href}>
-            {link.label}
-          </Link>
-        ))}
-      </nav>
+     <nav className="navigation">
+  {links
+    .filter((link) => link.href !== "/#contact")
+    .map((link) => (
+      <Link key={link.href} href={link.href}>
+        {link.label}
+      </Link>
+    ))}
+</nav>
 
       <div className="language-switcher">
         <button
