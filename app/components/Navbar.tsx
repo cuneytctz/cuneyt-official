@@ -39,7 +39,7 @@ export default function Navbar() {
   ];
 
   return (
-  
+  <header className="navbar">
 
      <nav className="navigation">
   {links
