@@ -34,6 +34,7 @@ export default function Navbar() {
         en: "Music",
       }[language],
     },
+      { href: "/#media", label: {tr:"Basında Ben",ru:"СМИ",kz:"БАҚ",en:"Media"}[language] },
     { href: "/#contact", label: t.nav.contact },
   ];
 
