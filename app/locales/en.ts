@@ -6,7 +6,7 @@ const en = {
     { year: "1978", title: "Born in Istanbul", text: "I was born on 13 November 1978 in Istanbul and spent my early years around Kadıköy." },
     { year: "1980s", title: "Childhood and education", text: "My childhood in Yeldeğirmeni and Kozyatağı taught me responsibility and human relations." },
     { year: "1990s", title: "First work experiences", text: "Experience in accounting, customs, sales and operations became the foundation of my later ventures." },
-    { year: "1990s", title: "A youth shaped by Galatasaray", text: "Football taught me belonging, determination, patience and team spirit." },
+    { year: "1990s", title: "Lives Devoted to the Club Crest", text: "Those were the years when school, work and love were on one side, and Galatasaray was on the other. A youth spent skipping classes to attend matches and ending relationships to follow our team to away games. For us, Galatasaray was not just a football club; it was a way of life." },
     { year: "2003", title: "The road to Kazakhstan", text: "A short business trip to Almaty became one of the major turning points of my life." },
     { year: "2003–2005", title: "Casino period", text: "Working in management and operations gave me valuable international experience." },
     { year: "2005–2007", title: "Hotel period", text: "I developed experience in hospitality, organization, customer relations and team management." },
