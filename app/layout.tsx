@@ -102,7 +102,11 @@ const personSchema = {
   "@id": `${siteUrl}/#person`,
 
   name: "Cüneyt Tanrıverdi",
-
+  sameAs: [
+    "https://www.linkedin.com/in/c%C3%BCneyt-tanr%C4%B1verdi-07a98a55/",
+    "https://www.instagram.com/cuneyt.tanriverdi/",
+    "https://www.facebook.com/tanriverdicuneyt",
+  ],
   alternateName: [
     "Cuneyt Tanriverdi",
     "Джунейт Танрыверди",
