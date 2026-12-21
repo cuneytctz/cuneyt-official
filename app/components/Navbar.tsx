@@ -29,7 +29,7 @@ export default function Navbar() {
     { href: `${home}#life`, label: t.nav.life },
     { href: `${home}#gallery`, label: t.nav.gallery },
     { href: `${home}#articles`, label: t.nav.articles },
-    { href: "/blog", label: t.nav.blog },
+    { href: localizedPath(language, "/blog"), label: t.nav.blog },
     {
       href: `${home}#music`,
       label: {
