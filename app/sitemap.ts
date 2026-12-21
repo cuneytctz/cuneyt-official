@@ -1,24 +1,50 @@
+
 import type { MetadataRoute } from "next";
 import { blogPosts } from "./data/blog";
+import {
+  siteUrl,
+  localizedPath,
+  languageAlternates,
+  type SiteLanguage,
+} from "./lib/i18n";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://www.cuneyttanriverdi.com";
+  const languages: SiteLanguage[] = [
+    "tr",
+    "ru",
+    "kz",
+    "en",
+  ];
 
-  return [
+  return languages.flatMap((language) => [
     {
-      url: baseUrl,
-      changeFrequency: "monthly",
+      url: `${siteUrl}${localizedPath(language)}`,
+      changeFrequency: "monthly" as const,
       priority: 1,
+      alternates: {
+        languages: languageAlternates("/"),
+      },
     },
     {
-      url: `${baseUrl}/blog`,
-      changeFrequency: "weekly",
+      url: `${siteUrl}${localizedPath(language, "/blog")}`,
+      changeFrequency: "weekly" as const,
       priority: 0.8,
+      alternates: {
+        languages: languageAlternates("/blog"),
+      },
     },
     ...blogPosts.map((post) => ({
-      url: `${baseUrl}/blog/${post.slug}`,
+      url: `${siteUrl}${localizedPath(
+        language,
+        `/blog/${post.slug}`
+      )}`,
       changeFrequency: "monthly" as const,
       priority: 0.7,
+      alternates: {
+        languages: languageAlternates(
+          `/blog/${post.slug}`
+        ),
+      },
     })),
-  ];
+  ]);
 }
