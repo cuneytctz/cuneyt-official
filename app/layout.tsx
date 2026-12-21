@@ -196,7 +196,7 @@ export default function RootLayout({
           }}
         />
 
-        <LanguageProvider>{children}</LanguageProvider>
+       <LanguageProvider initialLanguage="tr">{children}</LanguageProvider>
 
       </body>
     </html>
