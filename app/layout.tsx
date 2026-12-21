@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { LanguageProvider } from "./context/LanguageContext";
+import { createSeoMetadata } from "./lib/seo";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -18,6 +19,7 @@ const siteUrl = "https://www.cuneyttanriverdi.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
+  alternates: createSeoMetadata("tr").alternates,
 
   title: {
     default: "Cüneyt Tanrıverdi | Girişimci – Almatı, Kazakistan",
